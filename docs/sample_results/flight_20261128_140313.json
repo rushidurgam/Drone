@@ -1,0 +1,24 @@
+{
+  "regime": "spreading_fire",
+  "seed": 2,
+  "planner": "Risk-Weighted D* Lite",
+  "rho": 2.0,
+  "success": true,
+  "reason": "reached victims",
+  "flight_time_s": 86.54361510276794,
+  "mission_score": 0.6759417062171533,
+  "path_length_m": 636.0794391520382,
+  "turns": 1,
+  "turning_deg": 42.59946297932144,
+  "peak_risk": 0.0,
+  "mean_risk": 0.0,
+  "replans": 2,
+  "initial_plan_ms": 10.464885999908802,
+  "mean_replan_ms": 6.797291999987465,
+  "max_replan_ms": 8.604412000067896,
+  "connection": "tcp:127.0.0.1:5762",
+  "home": [
+    -35.363261,
+    149.1652299
+  ]
+}

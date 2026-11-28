@@ -1,0 +1,39 @@
+[14:03:13] Connecting to tcp:127.0.0.1:5762 ...
+[14:03:13] Heartbeat from system 1, component 0
+[14:03:13] Waiting for a GPS position from the simulated drone ...
+[14:03:20] Home = -35.3632610, 149.1652299
+[14:03:20] Uploaded 8 exclusion geofences
+[14:03:20] Scenario spreading_fire (seed 2); planner Risk-Weighted D* Lite; rho = 2.0
+[14:03:20] Victims are 608 m away; deadline T = 152 s
+[14:03:20] Mode -> GUIDED
+[14:03:20] Arming (waiting for the autopilot's pre-arm checks to pass) ...
+[14:03:20] [drone] Arm: Accels inconsistent
+[14:03:20] [drone] Arm: AHRS: waiting for home
+[14:03:23] [drone] Arm: Gyros inconsistent
+[14:03:23] [drone] Arm: AHRS: waiting for home
+[14:03:26] [drone] Arm: Gyros inconsistent
+[14:03:26] [drone] Arm: AHRS: waiting for home
+[14:03:29] [drone] Arm: Gyros inconsistent
+[14:03:29] [drone] Arm: AHRS: waiting for home
+[14:03:32] [drone] Arm: Gyros inconsistent
+[14:03:32] [drone] Arm: Need Position Estimate
+[14:03:35] [drone] Arm: Need Position Estimate
+[14:03:38] [drone] Arm: Need Position Estimate
+[14:03:40] [drone] PreArm: Need Position Estimate
+[14:03:41] [drone] Arm: Need Position Estimate
+[14:03:44] [drone] Arm: Need Position Estimate
+[14:03:47] [drone] Arm: Need Position Estimate
+[14:03:50] [drone] Arm: Need Position Estimate
+[14:03:53] [drone] Arming motors
+[14:03:53] Armed
+[14:03:53] Taking off to 30 m ...
+[14:04:09] Reached 27.0 m
+[14:04:09] Uploaded mission with 4 waypoints
+[14:04:09] Mode -> AUTO
+[14:04:09] Initial route: 5 waypoints, planned in 10.5 ms
+[14:04:09] [drone] Mission: 1 WP
+[14:04:30] Mode -> GUIDED
+[14:04:30] t= 20.8s  hazard on route -> re-planned in 8.6 ms (4 waypoints)
+[14:04:46] t= 37.0s  hazard on route -> re-planned in 5.0 ms (3 waypoints)
+[14:05:35] Mode -> LAND
+[14:05:36] RESULT: reached victims; flight 86.5 s; mission value M = 0.68; re-plans 2; peak risk 0.00
